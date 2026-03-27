@@ -1,0 +1,9 @@
+{
+  "buildCommand": "",
+  "outputDirectory": ".",
+  "installCommand": "",
+  "framework": null,
+  "rewrites": [
+    { "source": "/((?!_expo|assets|favicon\\.ico).*)", "destination": "/index.html" }
+  ]
+}
